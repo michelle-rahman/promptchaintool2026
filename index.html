@@ -29,7 +29,7 @@
       <div class="workspace-label">WORKSPACE <span>⌄</span></div>
       <div class="workspace"><span class="workspace-icon">P</span><span><b>Prompt studio</b><small>Superadmin workspace</small></span><span class="dots">···</span></div>
       <div class="nav-label">BUILD</div>
-      <button class="nav-item active"><span>◈</span> Prompt chains <span id="chain-count" class="count">0</span></button>
+      <button class="nav-item active" id="chains-nav"><span>◈</span> Prompt chains <span id="chain-count" class="count">0</span></button>
       <button class="nav-item" id="media-nav"><span>▧</span> Generated media</button>
       <div class="sidebar-bottom">
         <div class="tip-card"><div class="tip-icon">✦</div><b>Small steps, big ideas.</b><p>Chain prompts together to turn one input into something unexpected.</p><a href="#" id="new-chain-tip">Create a chain <span>↗</span></a></div>
@@ -38,7 +38,7 @@
     </aside>
     <main class="main">
       <header class="topbar"><div class="breadcrumb">Workspace <span>/</span> <b>Prompt chains</b></div><div class="top-actions"><span class="status"><i></i> All changes saved</span><button id="theme-toggle" class="icon-button theme-button" title="Change color theme">◐</button><button class="avatar small-avatar" id="top-avatar">?</button></div></header>
-      <section class="page-head"><div><p class="eyebrow">YOUR CREATIVE WORKFLOW</p><h1>Prompt chains<span class="period">.</span></h1><p class="subtitle">Connect a few good prompts. See where they take you.</p></div><button id="create-chain" class="button primary"><span class="plus">＋</span> New chain</button></section>
+      <section id="chain-header" class="page-head"><div><p class="eyebrow">YOUR CREATIVE WORKFLOW</p><h1>Prompt chains<span class="period">.</span></h1><p class="subtitle">Connect a few good prompts. See where they take you.</p></div><button id="create-chain" class="button primary"><span class="plus">＋</span> New chain</button></section>
       <div id="toolbar" class="toolbar"><div class="tabs"><button class="tab active" data-filter="all">All chains <span id="all-count">0</span></button><button class="tab" data-filter="recent">Recently edited</button></div><div class="search-wrap"><span>⌕</span><input id="search" placeholder="Search chains..." /></div></div>
       <section id="chain-list" class="chain-list"></section>
       <section id="empty-state" class="empty-state hidden"><div class="empty-art"><span>✳</span><i>↗</i><b>···</b></div><h2>Your next idea starts here.</h2><p>Create a prompt chain and start building something delightful, one step at a time.</p><button class="button primary" id="empty-create">＋ Create your first chain</button></section>
