@@ -1,6 +1,6 @@
-# Promptloom
+# Non-Human Memes · Humor Flavor Studio
 
-A small, Vercel-ready prompt-chain studio backed by Supabase. It supports Google OAuth with PKCE and a `profiles.is_superadmin` gate, prompt-chain and step CRUD, step reordering, sequential text generation with optional image input, saved outputs, search, and light/dark/system themes. Each step can select an active Gemini model from the shared `llm_models` / `llm_providers` catalog. Runs write one `generation_requests` row and one `llm_responses` row per step so the admin panel can inspect model, status, latency, and token counts.
+A Vercel-ready admin tool for building prompt chains that guide AI meme captions. It supports Google OAuth with PKCE and a `profiles.is_superadmin` gate, prompt-chain and step CRUD, step reordering, sequential text generation with optional image input, saved outputs, search, and light/dark/system themes. Each step can select an active Gemini model from the shared `llm_models` / `llm_providers` catalog. Runs write one `generation_requests` row and one `llm_responses` row per step so the admin panel can inspect model, status, latency, and token counts.
 
 ## Supabase setup
 
